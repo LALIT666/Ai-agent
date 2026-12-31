@@ -11,6 +11,7 @@
     "typescript": "^5"
   },
   "dependencies": {
+    "@openrouter/sdk": "^1.5.292",
     "axios": "^1.23.0"
   }
 }
